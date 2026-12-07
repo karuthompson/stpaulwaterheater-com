@@ -1,4 +1,4 @@
-window.WH={"api": "https://dupe-demo-v3.replit.app/api/site-leads", "site": "stpaulwaterheater.com", "zipHint":"55105","page_city": "St. Paul", "title": "Price your water heater"};
+window.WH={"api": "https://dupe-demo-v3.replit.app/api/site-leads", "site": "stpaulwaterheater.com", "zipHint":"55105","page_city": "St. Paul", "title": "Your water heater price"};
 
 (function(){
   var STEPS=[
